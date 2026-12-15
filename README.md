@@ -6,7 +6,7 @@
 
 **🎓 BUPT &amp; QMUL · Digital Media Technology (DMT)**
 
-💼 A student learning AI Agents — looking to build open-source Agent projects together.
+💼 A student learning Agent, CG, Harness — looking to build interesting opensource projects together.
 
 [![Email](https://img.shields.io/badge/Email-boya2007%40outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:boya2007@outlook.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=white-sand-grand&color=0078D4&style=flat-square&label=Profile+Views)
@@ -34,8 +34,7 @@
 
 ## 📦 Recent Work
 
-[![trpc-agent-go](https://github-readme-stats-ouuan.vercel.app/api/pin/?username=white-sand-grand&repo=trpc-agent-go&show_owner=true&description_lines_count=4)](https://github.com/white-sand-grand/trpc-agent-go)
-[![career-guide-for-students](https://github-readme-stats-ouuan.vercel.app/api/pin/?username=white-sand-grand&repo=career-guide-for-students&show_owner=true&description_lines_count=4)](https://github.com/white-sand-grand/career-guide-for-students)
+[![bupt-week](https://github-readme-stats-ouuan.vercel.app/api/pin/?username=white-sand-grand&repo=bupt-week&show_owner=true&description_lines_count=4)](https://github.com/white-sand-grand/bupt-week)
 
 ## 🐍 Contribution Snake
 
