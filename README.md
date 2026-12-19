@@ -34,7 +34,7 @@
 
 ## 📦 Recent Work
 
-[![bupt-week](https://github-readme-stats-ouuan.vercel.app/api/pin/?username=white-sand-grand&repo=bupt-week&show_owner=true&description_lines_count=4)](https://github.com/white-sand-grand/bupt-week)
+[![bupt-week](https://github-readme-stats.vercel.app/api/pin/?username=white-sand-grand&repo=bupt-week&show_owner=true&description_lines_count=4)](https://github.com/white-sand-grand/bupt-week)
 
 ## 🐍 Contribution Snake
 
